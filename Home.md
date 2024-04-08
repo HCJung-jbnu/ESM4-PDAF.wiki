@@ -7,6 +7,7 @@
 ```
 [미래기후] 
 ryu/Mirae123!@
+
 [전북대] 
 vpn: kma12345!@# 
 hcjung/Jung123!@ 
