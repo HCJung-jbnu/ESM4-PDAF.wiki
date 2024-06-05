@@ -6,14 +6,15 @@
 * 기상청 슈퍼컴--------------------------------------------------------
 ```
 [미래기후] 
-ryu/Mirae123!@
+ryu/Mirae4726$&@^
 
 [전북대] 
-vpn: kma12345!@# 
-hcjung/Jung123!@ 
-jypark/Jypcml321!
+vpn: jung12345!@# 
+hcjung/Jung4726$&@^
+jypark/Jbnucml123!
 ```
 
+Chat pass : Climateml1
 
 * 박종연 교수님 회의 id
 ```
