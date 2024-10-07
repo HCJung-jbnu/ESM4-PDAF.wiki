@@ -1,6 +1,15 @@
 * <전북대 jypark>
 ```
-저장 서버: port:2022, ip:210.117.132.58, jyp/jy098400OO
+[전북대 워크스테이션1]
+ssh -p 10022 cmlws@210.117.132.55
+passs : climateml!@
+
+[ESM4 작업 서버 - cmlc ]
+ssh -p 22 wjjeon@203.254.129.211
+pass : cmlcml
+
+hcjung / hcjungcml
+root / korea2018
 ```
 
 * 기상청 슈퍼컴--------------------------------------------------------
