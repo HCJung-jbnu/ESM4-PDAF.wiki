@@ -15,11 +15,11 @@ root / korea2018
 * 기상청 슈퍼컴--------------------------------------------------------
 ```
  [미래기후]
-ryu pass: 4726$&@^Jung
+ryu pass: Mirae4726$&@^
 
 [전북대 id]
 vpn pass:  kma12345!@#
-hcjung pass: 4726$&@^Jung
+hcjung pass: Jbnujung123!@#
 
 jypark / Jbnucml123!@#
 
