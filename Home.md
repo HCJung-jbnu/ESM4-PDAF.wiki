@@ -18,7 +18,7 @@ root / korea2018
 ryu pass: Mirae4726$&@^
 
 [전북대 id]
-vpn pass:  kma12345!@#
+vpn pass:  jung12345!@#
 hcjung pass: Jbnujung123!@#
 
 jypark / Jbnucml123!@#
