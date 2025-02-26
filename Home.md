@@ -18,16 +18,17 @@ root / korea2018
 ryu pass: Mirae4726$&@^
 
 [전북대 id]
-vpn pass:  jung12345!@#
-hcjung pass: Jbnujung123!@#
+vpn pass:  Jung1357!@#
+hcjung pass: Jbnukma123!@#
 
-jypark / Jbnucml123!@#
+jypark / Jbnu123!@#
 
 Chat 패스워드 : Climateml1
 
 [제주대 id]
-JNU_shjo / Marine!@#098
-jnu_ocnp / Marine!@#098
+JNU_shjo / Ocean123!@#
+jnu_ocnp / Marine123!@#
+jnu_ice / Ocean123!@#
 ```
 
 Chat pass : Climateml1
