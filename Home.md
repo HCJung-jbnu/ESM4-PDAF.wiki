@@ -28,7 +28,7 @@ Chat 패스워드 : Climateml1
 [제주대 id]
 JNU_shjo / Ocean123!@#
 jnu_ocnp / Marine123!@#
-jnu_ice / Ocean123!@#
+jnu_ice / Jejunu123!@#
 ```
 
 Chat pass : Climateml1
