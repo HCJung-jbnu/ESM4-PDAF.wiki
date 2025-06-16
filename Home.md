@@ -15,20 +15,20 @@ root / korea2018
 * 기상청 슈퍼컴--------------------------------------------------------
 ```
  [미래기후]
-ryu pass: 4726$&@^Mirae
+ryu pass: 123!@#Mirae
 
 [전북대 id]
 vpn pass:  Jung1357!@#
-hcjung pass: Jbnukma123!@#
+hcjung pass: Jung123!@#
 
-jypark / Jbnu123!@#
+jypark / 
 
 Chat 패스워드 : Climateml1
 
 [제주대 id]
-JNU_shjo / Ocean123!@#
-jnu_ocnp / Marine123!@#
-jnu_ice / Jejunu123!@#
+JNU_shjo /
+jnu_ocnp / 
+jnu_ice / 
 ```
 
 Chat pass : Climateml1
