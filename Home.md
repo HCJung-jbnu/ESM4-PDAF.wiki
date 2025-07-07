@@ -20,7 +20,7 @@ ryu pass: 123!@#Mirae
 [전북대 id]
 vpn pass:  Jung1357!@#
 hcjung pass: Jung123!@#
-jypark pass: Jyp4726!@#
+jypark pass: Cml123!@#
 mwlee pass: sruMQy8?X
 
 Chat 패스워드 : Climateml1
