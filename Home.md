@@ -18,10 +18,13 @@ root / korea2018
 ryu pass: 123!@#Mirae
 
 [전북대 id]
-vpn pass:  Jung1357!@#
+hcjung vpn pass:  Jung1357!@#
+hkkim vpn pass: Hkkim!!1030
+
 hcjung pass: Jung123!@#
 jypark pass: Cml123!@#
 mwlee pass: sruMQy8?X
+hkkim pass: Rlagksrud!23
 
 Chat 패스워드 : Climateml1
 
