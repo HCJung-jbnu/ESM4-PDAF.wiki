@@ -18,10 +18,10 @@ root / korea2018
 ryu pass: Mirae4726$&@^
 
 [전북대 id]
-hcjung vpn pass:  Jung4726$&@^
+hcjung vpn pass:  Jung1357!@#
 hkkim vpn pass: Hkkim!!1030
 
-hcjung pass: Jung123!@#
+hcjung pass: Jung4726$&@^
 jypark pass: Cml123!@#
 hkkim pass: Rlagksrud!23
 mwlee pass: yooN0#2#!
