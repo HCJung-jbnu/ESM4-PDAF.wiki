@@ -15,10 +15,10 @@ root / korea2018
 * 기상청 슈퍼컴--------------------------------------------------------
 ```
  [미래기후]
-ryu pass: 123!@#Mirae
+ryu pass: Mirae4726$&@^
 
 [전북대 id]
-hcjung vpn pass:  Jung1357!@#
+hcjung vpn pass:  Jung4726$&@^
 hkkim vpn pass: Hkkim!!1030
 
 hcjung pass: Jung123!@#
