@@ -22,7 +22,7 @@ hcjung vpn pass:  Jung1357!@#
 hkkim vpn pass: Hkkim!!1030
 
 hcjung pass: Jung4726$&@^
-jypark pass: Cml123!@#
+jypark pass: Jyp4726$&@^
 hkkim pass: Rlagksrud!23
 mwlee pass: yooN0#2#!
 
