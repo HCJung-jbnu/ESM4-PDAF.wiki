@@ -23,7 +23,7 @@ hkkim vpn pass: Hkkim!!1030
 
 hcjung pass: Jung4726$&@^
 jypark pass: Jyp4726$&@^
-hkkim pass: Rlagksrud!23
+hkkim pass: Kimhk123!@#
 mwlee pass: yooN0#2#!
 
 Chat 패스워드 : Climateml1
