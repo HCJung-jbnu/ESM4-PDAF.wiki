@@ -21,7 +21,7 @@ ryu pass: Mirae4726$&@^
 hcjung vpn pass:  Jung1357!@#
 hkkim vpn pass: Hkkim!!1030
 
-hcjung pass: Jung4726$&@^
+hcjung pass: 1357!@#Jung
 jypark pass: Jyp4726$&@^
 hkkim pass: Kimhk123!@#
 mwlee pass: yooN0#2#!
