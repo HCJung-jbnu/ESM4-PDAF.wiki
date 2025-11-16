@@ -21,7 +21,7 @@ ryu pass: 1357!@#Mirae
 hcjung vpn pass:  Jung1357!@#
 hkkim vpn pass: Hkkim!!1030
 
-hcjung pass: 1357!@#Jung
+hcjung pass: Jung!@#4726
 jypark pass: 1357!@#Park
 hkkim pass: 4726!@#Jbnuhk
 mwlee pass: yooN0#2#@
