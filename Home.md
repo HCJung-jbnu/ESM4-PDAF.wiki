@@ -30,6 +30,8 @@ Chat 패스워드 : Climateml1
 
 http://glair.apcc21.org/glosea : jypark/jypark123
 
+[명지대 id]
+edcol1 / Mju1234!@#
 
 [제주대 id]
 JNU_shjo /
