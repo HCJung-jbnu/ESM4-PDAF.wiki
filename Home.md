@@ -16,19 +16,14 @@ root / korea2018
 ```
 [전북대 id]
 hcjung vpn pass:  Jung1357!@#
-hkkim vpn pass: Hkkim!!1030
 
 hcjung pass: Jhc123!@#
-jypark pass: 4726Jyp$&@^
-hkkim pass: hkHk123!@#
+jypark pass: Cml123!@#
 mwlee pass: hyuN1(9@@
 
 Chat 패스워드 : Climateml1
 
 http://glair.apcc21.org/glosea : jypark/jypark123
-
-[명지대 id]
-edcol1 / Mju1234!@#
 
 [제주대 id]
 JNU_shjo /
