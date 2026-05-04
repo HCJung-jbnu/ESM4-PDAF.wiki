@@ -17,7 +17,7 @@ root / korea2018
 [전북대 id]
 hcjung vpn pass:  Jung1357!@#
 
-hcjung pass: Jung4726$&@^
+hcjung pass: Hcj123!@#
 jypark pass: Jyp4726$&@^
 mwlee pass: hyuN1(9@@
 
