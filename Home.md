@@ -18,7 +18,7 @@ root / korea2018
 hcjung vpn pass:  Jung1357!@#
 
 hcjung pass: Jung$&@^4726
-jypark pass: 6274Cml!@#
+jypark pass: Bio123!@#
 mwlee pass: hyuN1(9@@
 
 Chat 패스워드 : Climateml1
