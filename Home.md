@@ -27,8 +27,8 @@ http://glair.apcc21.org/glosea : jypark/jypark123
 
 [제주대 id]
 JNU_shjo /
-jnu_ocnp / Marine123!@#
-jnu_cice / Marine123!@#
+jnu_ocnp / Ocean123!@#
+jnu_cice / Ocean123!@#
 ```
 
 Chat pass : Climateml1
