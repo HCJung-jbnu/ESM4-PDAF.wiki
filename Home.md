@@ -27,7 +27,7 @@ http://glair.apcc21.org/glosea : jypark/jypark123
 
 [제주대 id]
 JNU_shjo / Dkim123!@#
-jnu_ocnp / 
+jnu_ocnp / Dkim123!@#
 jnu_cice / Dkim123!@#
 ```
 
